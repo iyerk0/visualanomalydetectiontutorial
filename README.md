@@ -2,7 +2,7 @@
 
 **A hands-on, beginner-friendly tutorial: from "what is an anomaly?" to a 2025 model that inspects 15 different products with a single network.**
 
-[![Open Part 2 in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-GITHUB-USERNAME/visual-anomaly-detection-tutorial/blob/main/notebooks/part2-patchcore.ipynb)
+[![Open Part 2 in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/iyerk0/visual-anomaly-detection-tutorial/blob/main/notebooks/part2-patchcore.ipynb)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 [![Content: CC BY-NC-SA 4.0](https://img.shields.io/badge/content-CC%20BY--NC--SA%204.0-lightgrey.svg)](LICENSE-CONTENT.md)
 
@@ -119,7 +119,7 @@ If you use MVTec AD, please cite: Bergmann, Fauser, Sattlegger and Steger, *MVTe
 
 ## Questions?
 
-Ask in [Discussions](https://github.com/YOUR-GITHUB-USERNAME/visual-anomaly-detection-tutorial/discussions). Good questions become new entries in the [FAQ](faq.md).
+Ask in [Discussions](https://github.com/iyerk0/visual-anomaly-detection-tutorial/discussions). Good questions become new entries in the [FAQ](faq.md).
 
 ## Credits
 
