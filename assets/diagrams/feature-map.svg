@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" role="img" aria-label="A defect patch lands far from every cluster of normal patches" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<defs><marker id="m64748b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker></defs>
+<rect x="1" y="1" width="998" height="438" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+<text x="28" y="44" font-size="21" font-weight="700" fill="#0f172a" text-anchor="start">A defect patch lands far from every cluster of normal patches</text>
+<text x="28" y="68" font-size="13.5" font-weight="400" fill="#475569" text-anchor="start">Each dot is one patch&#x27;s feature vector, flattened to 2D for illustration (not real data)</text>
+<circle cx="200" cy="180" r="46" fill="none" stroke="#94a3b8" stroke-width="1.25" stroke-dasharray="4 4"/>
+<circle cx="180" cy="172" r="5" fill="#475569" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<circle cx="194" cy="160" r="5" fill="#475569" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<circle cx="212" cy="168" r="5" fill="#475569" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<circle cx="222" cy="184" r="5" fill="#475569" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<circle cx="208" cy="198" r="5" fill="#475569" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<circle cx="190" cy="194" r="5" fill="#475569" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<circle cx="174" cy="190" r="5" fill="#475569" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<circle cx="200" cy="180" r="5" fill="#475569" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<circle cx="216" cy="154" r="5" fill="#475569" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<circle cx="184" cy="156" r="5" fill="#475569" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<text x="200" y="122" font-size="13.5" font-weight="600" fill="#0f172a" text-anchor="middle">rim patches</text>
+<circle cx="430" cy="310" r="46" fill="none" stroke="#94a3b8" stroke-width="1.25" stroke-dasharray="4 4"/>
+<circle cx="410" cy="302" r="5" fill="#475569" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<circle cx="424" cy="290" r="5" fill="#475569" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<circle cx="442" cy="298" r="5" fill="#475569" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<circle cx="452" cy="314" r="5" fill="#475569" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<circle cx="438" cy="328" r="5" fill="#475569" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<circle cx="420" cy="324" r="5" fill="#475569" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<circle cx="404" cy="320" r="5" fill="#475569" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<circle cx="430" cy="310" r="5" fill="#475569" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<circle cx="446" cy="284" r="5" fill="#475569" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<circle cx="414" cy="286" r="5" fill="#475569" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<text x="430" y="252" font-size="13.5" font-weight="600" fill="#0f172a" text-anchor="middle">glass-wall patches</text>
+<circle cx="760" cy="180" r="46" fill="none" stroke="#94a3b8" stroke-width="1.25" stroke-dasharray="4 4"/>
+<circle cx="740" cy="172" r="5" fill="#475569" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<circle cx="754" cy="160" r="5" fill="#475569" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<circle cx="772" cy="168" r="5" fill="#475569" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<circle cx="782" cy="184" r="5" fill="#475569" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<circle cx="768" cy="198" r="5" fill="#475569" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<circle cx="750" cy="194" r="5" fill="#475569" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<circle cx="734" cy="190" r="5" fill="#475569" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<circle cx="760" cy="180" r="5" fill="#475569" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<circle cx="776" cy="154" r="5" fill="#475569" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<circle cx="744" cy="156" r="5" fill="#475569" fill-opacity="0.7" stroke="none" stroke-width="1"/>
+<text x="760" y="122" font-size="13.5" font-weight="600" fill="#0f172a" text-anchor="middle">background patches</text>
+<circle cx="720" cy="370" r="9" fill="#dc2626" stroke="none" stroke-width="1"/>
+<text x="702" y="375" font-size="14" font-weight="700" fill="#0f172a" text-anchor="end">chipped-rim patch</text>
+<text x="702" y="393" font-size="12" font-weight="400" fill="#475569" text-anchor="end">no close normal twin</text>
+<path d="M722.5 358.3 L750.1 227.0" fill="none" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#m64748b)"/>
+<text x="760" y="290" font-size="12.5" font-weight="400" fill="#475569" text-anchor="start">distance to nearest</text>
+<text x="760" y="307" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="start">normal = anomaly score</text>
+</svg>

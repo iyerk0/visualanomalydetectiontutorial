@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" role="img" aria-label="A missed hairline scratch barely dents pixel AUROC but halves PRO" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<defs></defs>
+<rect x="1" y="1" width="998" height="418" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+<text x="28" y="44" font-size="21" font-weight="700" fill="#0f172a" text-anchor="start">A missed hairline scratch barely dents pixel AUROC, but halves PRO</text>
+<rect x="28" y="92" width="458" height="300" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25"/>
+<text x="48" y="122" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">Pixel AUROC counts pixels</text>
+<rect x="48" y="140" width="418" height="170" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.25"/>
+<ellipse cx="178" cy="225" rx="85" ry="52" fill="#16a34a" fill-opacity="0.25" stroke="#16a34a" stroke-width="1.75"/>
+<line x1="358" y1="190" x2="400" y2="216" stroke="#dc2626" stroke-width="3.5"/>
+<text x="178" y="230" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="middle">large stain: found</text>
+<text x="380" y="178" font-size="12.5" font-weight="700" fill="#dc2626" text-anchor="middle">scratch: missed</text>
+<text x="48" y="342" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">50,000 of 50,200 defect pixels found</text>
+<text x="48" y="366" font-size="12.5" font-weight="400" fill="#475569" text-anchor="start">99.6%: looks near-perfect</text>
+<rect x="514" y="92" width="458" height="300" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25"/>
+<text x="534" y="122" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">PRO gives each region one vote</text>
+<rect x="534" y="140" width="418" height="170" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.25"/>
+<ellipse cx="664" cy="225" rx="85" ry="52" fill="#16a34a" fill-opacity="0.25" stroke="#16a34a" stroke-width="1.75"/>
+<line x1="844" y1="190" x2="886" y2="216" stroke="#dc2626" stroke-width="3.5"/>
+<text x="664" y="230" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="middle">1 vote: found</text>
+<text x="866" y="178" font-size="12.5" font-weight="700" fill="#dc2626" text-anchor="middle">1 vote: missed</text>
+<text x="534" y="342" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">1 of 2 defect regions found</text>
+<text x="534" y="366" font-size="12.5" font-weight="400" fill="#475569" text-anchor="start">50%: the miss is exposed</text>
+</svg>

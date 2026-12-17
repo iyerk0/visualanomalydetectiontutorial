@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 610" role="img" aria-label="Every family is a different way of measuring surprise" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<defs><marker id="m64748b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker></defs>
+<rect x="1" y="1" width="998" height="608" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+<text x="28" y="44" font-size="21" font-weight="700" fill="#0f172a" text-anchor="start">Every family is a different way of measuring surprise</text>
+<text x="28" y="96" font-size="12" font-weight="700" fill="#475569" text-anchor="start" letter-spacing="0.6">HOW SURPRISE IS MEASURED</text>
+<text x="380" y="96" font-size="12" font-weight="700" fill="#475569" text-anchor="start" letter-spacing="0.6">FAMILY · EXAMPLE METHODS</text>
+<rect x="28" y="110" width="318" height="54" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="187.0" y="141.0" font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="middle">Distance to nearest normal</text>
+<path d="M346 137H378" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#m64748b)"/>
+<rect x="380" y="110" width="592" height="54" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="398" y="133" font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="start">Memory bank (the photo album)</text>
+<text x="398" y="152" font-size="12.5" font-weight="400" fill="#475569" text-anchor="start">PaDiM, PatchCore, AnomalyDINO</text>
+<rect x="28" y="180" width="318" height="54" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="187.0" y="211.0" font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="middle">Error of a rebuild</text>
+<path d="M346 207H378" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#m64748b)"/>
+<rect x="380" y="180" width="592" height="54" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="398" y="203" font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="start">Reconstruction of pixels or features (sketch artist)</text>
+<text x="398" y="222" font-size="12.5" font-weight="400" fill="#475569" text-anchor="start">Autoencoder, GANomaly, DiffusionAD, Dinomaly</text>
+<rect x="28" y="250" width="318" height="54" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25"/>
+<text x="187.0" y="281.0" font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="middle">Disagreement of two networks</text>
+<path d="M346 277H378" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#m64748b)"/>
+<rect x="380" y="250" width="592" height="54" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25"/>
+<text x="398" y="273" font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="start">Student–teacher (the apprentice)</text>
+<text x="398" y="292" font-size="12.5" font-weight="400" fill="#475569" text-anchor="start">STFPM, Reverse Distillation, EfficientAD</text>
+<rect x="28" y="320" width="318" height="54" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25"/>
+<text x="187.0" y="351.0" font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="middle">Low likelihood</text>
+<path d="M346 347H378" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#m64748b)"/>
+<rect x="380" y="320" width="592" height="54" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25"/>
+<text x="398" y="343" font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="start">Normalizing flows (the statistician)</text>
+<text x="398" y="362" font-size="12.5" font-weight="400" fill="#475569" text-anchor="start">CFlow, FastFlow, MSFlow</text>
+<rect x="28" y="390" width="318" height="54" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25"/>
+<text x="187.0" y="421.0" font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="middle">Fake-defect detector</text>
+<path d="M346 417H378" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#m64748b)"/>
+<rect x="380" y="390" width="592" height="54" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25"/>
+<text x="398" y="413" font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="start">Synthetic anomalies (the fire drill)</text>
+<text x="398" y="432" font-size="12.5" font-weight="400" fill="#475569" text-anchor="start">CutPaste, DRAEM, SimpleNet, GLASS</text>
+<rect x="28" y="460" width="318" height="54" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25"/>
+<text x="187.0" y="491.0" font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="middle">Similarity to a text prompt</text>
+<path d="M346 487H378" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#m64748b)"/>
+<rect x="380" y="460" width="592" height="54" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25"/>
+<text x="398" y="483" font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="start">Zero/few-shot vision-language (describe it in words)</text>
+<text x="398" y="502" font-size="12.5" font-weight="400" fill="#475569" text-anchor="start">WinCLIP, AnomalyCLIP, AdaCLIP, AnomalyVFM</text>
+<rect x="28" y="532" width="944" height="40" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.25"/>
+<text x="500" y="557" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="middle">Unified multi-class is a goal, not a mechanism: one model for all products (UniAD, MambaAD, Dinomaly)</text>
+<text x="28" y="594" font-size="12" font-weight="400" fill="#475569" text-anchor="start">Highlighted: the two mechanisms you build in this tutorial (PatchCore, then Dinomaly)</text>
+</svg>

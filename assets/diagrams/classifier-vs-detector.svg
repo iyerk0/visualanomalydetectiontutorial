@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 460" role="img" aria-label="A classifier can call an unseen defect good; an anomaly detector flags anything outside normal" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<defs></defs>
+<rect x="1" y="1" width="998" height="458" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+<text x="28" y="44" font-size="21" font-weight="700" fill="#0f172a" text-anchor="start">A classifier only knows the classes it saw. A detector fences in normal.</text>
+<text x="28" y="68" font-size="13.5" font-weight="400" fill="#475569" text-anchor="start">Same data, two ways to draw the boundary. A brand-new defect type (the glue drip) shows the difference.</text>
+<rect x="24" y="92" width="464" height="300" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.25"/>
+<text x="44" y="120" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">Classifier</text>
+<text x="44" y="140" font-size="12.5" font-weight="400" fill="#475569" text-anchor="start">learns a line between classes it has seen</text>
+<circle cx="120" cy="255" r="6" fill="#0d9488" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<circle cx="140" cy="233" r="6" fill="#0d9488" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<circle cx="168" cy="245" r="6" fill="#0d9488" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<circle cx="180" cy="273" r="6" fill="#0d9488" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<circle cx="160" cy="295" r="6" fill="#0d9488" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<circle cx="132" cy="287" r="6" fill="#0d9488" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<circle cx="112" cy="279" r="6" fill="#0d9488" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<circle cx="150" cy="265" r="6" fill="#0d9488" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<circle cx="172" cy="225" r="6" fill="#0d9488" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<circle cx="122" cy="231" r="6" fill="#0d9488" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<circle cx="190" cy="253" r="6" fill="#0d9488" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<circle cx="148" cy="309" r="6" fill="#0d9488" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<circle cx="376" cy="187" r="6" fill="#dc2626" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<circle cx="398" cy="181" r="6" fill="#dc2626" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<circle cx="404" cy="203" r="6" fill="#dc2626" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<circle cx="384" cy="207" r="6" fill="#dc2626" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<circle cx="390" cy="195" r="6" fill="#dc2626" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<circle cx="376" cy="322" r="6" fill="#d97706" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<circle cx="398" cy="316" r="6" fill="#d97706" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<circle cx="404" cy="338" r="6" fill="#d97706" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<circle cx="384" cy="342" r="6" fill="#d97706" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<circle cx="390" cy="330" r="6" fill="#d97706" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<path d="M285 160 C 265 220, 300 300, 280 380" fill="none" stroke="#0f172a" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="296" y="172" font-size="11.5" font-weight="600" fill="#475569" text-anchor="start">decision line</text>
+<path d="M232 164L243 175L232 186L221 175Z" fill="#7c3aed"/>
+<text x="232" y="205" font-size="11.5" font-weight="700" fill="#7c3aed" text-anchor="middle">new defect:</text>
+<text x="232" y="220" font-size="11.5" font-weight="700" fill="#7c3aed" text-anchor="middle">called “good”</text>
+<rect x="512" y="92" width="464" height="300" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.25"/>
+<text x="532" y="120" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">Anomaly detector</text>
+<text x="532" y="140" font-size="12.5" font-weight="400" fill="#475569" text-anchor="start">learns a fence around normal only</text>
+<ellipse cx="700" cy="270" rx="88" ry="78" fill="#f0fdfa" stroke="#0d9488" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="670" cy="260" r="6" fill="#0d9488" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<circle cx="690" cy="238" r="6" fill="#0d9488" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<circle cx="718" cy="250" r="6" fill="#0d9488" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<circle cx="730" cy="278" r="6" fill="#0d9488" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<circle cx="710" cy="300" r="6" fill="#0d9488" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<circle cx="682" cy="292" r="6" fill="#0d9488" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<circle cx="662" cy="284" r="6" fill="#0d9488" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<circle cx="700" cy="270" r="6" fill="#0d9488" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<circle cx="722" cy="230" r="6" fill="#0d9488" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<circle cx="672" cy="236" r="6" fill="#0d9488" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<circle cx="740" cy="258" r="6" fill="#0d9488" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<circle cx="698" cy="314" r="6" fill="#0d9488" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<circle cx="886" cy="187" r="6" fill="#dc2626" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<circle cx="908" cy="181" r="6" fill="#dc2626" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<circle cx="914" cy="203" r="6" fill="#dc2626" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<circle cx="894" cy="207" r="6" fill="#dc2626" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<circle cx="900" cy="195" r="6" fill="#dc2626" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<circle cx="886" cy="322" r="6" fill="#d97706" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<circle cx="908" cy="316" r="6" fill="#d97706" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<circle cx="914" cy="338" r="6" fill="#d97706" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<circle cx="894" cy="342" r="6" fill="#d97706" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<circle cx="900" cy="330" r="6" fill="#d97706" fill-opacity="0.85" stroke="none" stroke-width="1"/>
+<path d="M600 159L611 170L600 181L589 170Z" fill="#7c3aed"/>
+<text x="600" y="200" font-size="11.5" font-weight="700" fill="#7c3aed" text-anchor="middle">new defect:</text>
+<text x="600" y="215" font-size="11.5" font-weight="700" fill="#7c3aed" text-anchor="middle">flagged</text>
+<text x="810" y="372" font-size="11.5" font-weight="600" fill="#475569" text-anchor="middle">anything outside the fence is flagged</text>
+<circle cx="40" cy="422" r="6" fill="#0d9488" stroke="none" stroke-width="1"/>
+<text x="54" y="426" font-size="12.5" font-weight="400" fill="#475569" text-anchor="start">good</text>
+<circle cx="120" cy="422" r="6" fill="#dc2626" stroke="none" stroke-width="1"/>
+<text x="134" y="426" font-size="12.5" font-weight="400" fill="#475569" text-anchor="start">scratch (seen in training)</text>
+<circle cx="320" cy="422" r="6" fill="#d97706" stroke="none" stroke-width="1"/>
+<text x="334" y="426" font-size="12.5" font-weight="400" fill="#475569" text-anchor="start">dent (seen in training)</text>
+<path d="M510 411L521 422L510 433L499 422Z" fill="#7c3aed"/>
+<text x="528" y="426" font-size="12.5" font-weight="400" fill="#475569" text-anchor="start">glue drip (never seen before)</text>
+</svg>

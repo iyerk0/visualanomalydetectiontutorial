@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" role="img" aria-label="ROC curve for the five-image example, with points E, C, D, B, and A marked; the area under it is 5/6" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<defs></defs>
+<rect x="1" y="1" width="998" height="468" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+<text x="28" y="44" font-size="21" font-weight="700" fill="#0f172a" text-anchor="start">AUROC is the area under this staircase: 5/6 ≈ 0.83</text>
+<text x="28" y="68" font-size="13.5" font-weight="400" fill="#475569" text-anchor="start">The five worked-example images, ranked by score, traced into an ROC curve.</text>
+<text x="40" y="112" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">1. Rank images by score</text>
+<line x1="60" y1="220" x2="420" y2="220" stroke="#64748b" stroke-width="1.5"/>
+<line x1="60" y1="215" x2="60" y2="225" stroke="#64748b" stroke-width="1.25"/>
+<text x="60" y="242" font-size="11.5" font-weight="400" fill="#475569" text-anchor="middle">0</text>
+<line x1="240.0" y1="215" x2="240.0" y2="225" stroke="#64748b" stroke-width="1.25"/>
+<text x="240.0" y="242" font-size="11.5" font-weight="400" fill="#475569" text-anchor="middle">0.5</text>
+<line x1="420" y1="215" x2="420" y2="225" stroke="#64748b" stroke-width="1.25"/>
+<text x="420" y="242" font-size="11.5" font-weight="400" fill="#475569" text-anchor="middle">1</text>
+<text x="420" y="260" font-size="11.5" font-weight="600" fill="#475569" text-anchor="end">score →</text>
+<circle cx="132.0" cy="220" r="9" fill="#0d9488" stroke="none" stroke-width="1"/>
+<text x="132.0" y="202" font-size="13" font-weight="700" fill="#0d9488" text-anchor="middle">A</text>
+<circle cx="168.0" cy="220" r="9" fill="#0d9488" stroke="none" stroke-width="1"/>
+<text x="168.0" y="202" font-size="13" font-weight="700" fill="#0d9488" text-anchor="middle">B</text>
+<circle cx="276.0" cy="220" r="9" fill="#0d9488" stroke="none" stroke-width="1"/>
+<text x="276.0" y="202" font-size="13" font-weight="700" fill="#0d9488" text-anchor="middle">C</text>
+<circle cx="240.0" cy="220" r="9" fill="#dc2626" stroke="none" stroke-width="1"/>
+<text x="240.0" y="202" font-size="13" font-weight="700" fill="#dc2626" text-anchor="middle">D</text>
+<circle cx="384.0" cy="220" r="9" fill="#dc2626" stroke="none" stroke-width="1"/>
+<text x="384.0" y="202" font-size="13" font-weight="700" fill="#dc2626" text-anchor="middle">E</text>
+<circle cx="70" cy="290" r="7" fill="#0d9488" stroke="none" stroke-width="1"/>
+<text x="84" y="294" font-size="12.5" font-weight="400" fill="#475569" text-anchor="start">good (A, B, C)</text>
+<circle cx="220" cy="290" r="7" fill="#dc2626" stroke="none" stroke-width="1"/>
+<text x="234" y="294" font-size="12.5" font-weight="400" fill="#475569" text-anchor="start">defective (D, E)</text>
+<text x="40" y="330" font-size="12.5" font-weight="400" fill="#475569" text-anchor="start">Walk down from the highest score.</text>
+<text x="40" y="349" font-size="12.5" font-weight="400" fill="#475569" text-anchor="start">Each defective image steps the curve up,</text>
+<text x="40" y="368" font-size="12.5" font-weight="400" fill="#475569" text-anchor="start">each good image steps it right.</text>
+<text x="40" y="410" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="start">E beats 3 good images, D beats 2:</text>
+<text x="40" y="429" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="start">5 wins out of 6 pairs = 0.83</text>
+<text x="520" y="112" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">2. Trace the ROC curve</text>
+<path d="M580 400 L580.0 400.0 L580.0 270.0 L680.0 270.0 L680.0 140.0 L780.0 140.0 L880.0 140.0 L880 400 Z" fill="#2563eb" fill-opacity="0.12"/>
+<rect x="580" y="140" width="300" height="260" rx="0" fill="none" stroke="#cbd5e1" stroke-width="1.25"/>
+<line x1="580" y1="400" x2="880" y2="140" stroke="#94a3b8" stroke-width="1.25" stroke-dasharray="5 5"/>
+<path d="M580.0 400.0 L580.0 270.0 L680.0 270.0 L680.0 140.0 L780.0 140.0 L880.0 140.0" fill="none" stroke="#2563eb" stroke-width="3"/>
+<text x="580" y="418" font-size="11.5" font-weight="400" fill="#475569" text-anchor="middle">0</text>
+<text x="570" y="404" font-size="11.5" font-weight="400" fill="#475569" text-anchor="end">0</text>
+<text x="730.0" y="418" font-size="11.5" font-weight="400" fill="#475569" text-anchor="middle">0.5</text>
+<text x="570" y="274.0" font-size="11.5" font-weight="400" fill="#475569" text-anchor="end">0.5</text>
+<text x="880" y="418" font-size="11.5" font-weight="400" fill="#475569" text-anchor="middle">1</text>
+<text x="570" y="144" font-size="11.5" font-weight="400" fill="#475569" text-anchor="end">1</text>
+<text x="730.0" y="440" font-size="12" font-weight="600" fill="#475569" text-anchor="middle">false-positive rate (good images flagged)</text>
+<text x="538" y="270.0" font-size="12" font-weight="600" fill="#475569" text-anchor="middle" transform="rotate(-90 538 270.0)">true-positive rate (defects caught)</text>
+<text x="766.0" y="309.0" font-size="15" font-weight="700" fill="#2563eb" text-anchor="middle">area = 0.83</text>
+<text x="796.0" y="256.8" font-size="11.5" font-weight="400" fill="#475569" text-anchor="middle">coin flip = 0.5</text>
+<circle cx="580" cy="270.0" r="4" fill="#2563eb" stroke="none" stroke-width="1"/>
+<circle cx="680.0" cy="270.0" r="4" fill="#2563eb" stroke="none" stroke-width="1"/>
+<circle cx="680.0" cy="140" r="4" fill="#2563eb" stroke="none" stroke-width="1"/>
+<circle cx="780.0" cy="140" r="4" fill="#2563eb" stroke="none" stroke-width="1"/>
+<circle cx="880" cy="140" r="4" fill="#2563eb" stroke="none" stroke-width="1"/>
+<text x="588" y="262.0" font-size="12" font-weight="700" fill="#dc2626" text-anchor="start">E</text>
+<text x="688.0" y="286.0" font-size="12" font-weight="700" fill="#0d9488" text-anchor="start">C</text>
+<text x="688.0" y="156" font-size="12" font-weight="700" fill="#dc2626" text-anchor="start">D</text>
+<text x="788.0" y="156" font-size="12" font-weight="700" fill="#0d9488" text-anchor="start">B</text>
+<text x="872" y="156" font-size="12" font-weight="700" fill="#0d9488" text-anchor="end">A</text>
+</svg>

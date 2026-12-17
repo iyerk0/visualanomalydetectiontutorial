@@ -1,0 +1,24 @@
+# Data and training outputs: never commit these
+datasets/
+results/
+*.pt
+*.pth
+*.ckpt
+weights/
+
+# Python and notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Editors and OS
+.vscode/
+!.vscode/
+.vscode/*
+!.vscode/settings.json
+.idea/
+.DS_Store
+
+# Website build output (if you use Jupyter Book or MkDocs)
+_build/
+site/
